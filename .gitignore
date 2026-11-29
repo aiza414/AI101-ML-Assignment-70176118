@@ -1,0 +1,16 @@
+# datasets & big files (assignment rule: nothing > 50 MB on GitHub)
+data/*
+!data/README.md
+*.csv.zip
+*.pt
+*.pth
+*.h5
+*.pkl
+*.npy
+checkpoints/
+# environments / caches
+venv/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store

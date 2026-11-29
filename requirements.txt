@@ -1,0 +1,21 @@
+# AI-101 ML Assignment - tasks A1, B2, C3   (Python 3.11)
+# Install:  pip install -r requirements.txt
+numpy>=1.26
+pandas>=2.1
+scipy>=1.11
+matplotlib>=3.8
+seaborn>=0.13
+scikit-learn>=1.3       
+jupyter>=1.0
+ipykernel>=6.0
+tqdm>=4.66
+
+B2 (Wine reviews)
+lightgbm>=4.0
+
+C3 (Image captioning)
+torch>=2.1
+torchvision>=0.16
+nltk>=3.8
+Pillow>=10.0
+
