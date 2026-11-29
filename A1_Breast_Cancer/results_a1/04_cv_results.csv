@@ -1,0 +1,6 @@
+Model,Best params,CV recall (mean),CV recall (std),CV f1 (mean),CV f1 (std),CV roc_auc (mean),CV roc_auc (std)
+Logistic Regression,{'C': 1},0.9529,0.0399,0.964,0.0207,0.9958,0.0047
+SVM (RBF),"{'C': 10, 'gamma': 'scale'}",0.9647,0.0288,0.9674,0.0114,0.9935,0.0059
+k-NN,"{'n_neighbors': 3, 'weights': 'uniform'}",0.9353,0.039,0.9633,0.025,0.9887,0.0131
+Random Forest,"{'max_depth': None, 'min_samples_leaf': 1, 'n_estimators': 500}",0.9353,0.039,0.949,0.0278,0.9879,0.0073
+Gradient Boosting,"{'learning_rate': 0.1, 'max_depth': 2, 'n_estimators': 200}",0.9588,0.0144,0.9645,0.0118,0.9933,0.0054

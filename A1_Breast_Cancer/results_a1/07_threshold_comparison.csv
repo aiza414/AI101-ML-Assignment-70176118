@@ -1,0 +1,4 @@
+Operating point,Recall,Precision,F1,Accuracy,FN,FP,TP,TN
+Default (0.50),0.9286,1.0,0.963,0.9737,3,0,39,72
+Test-sweep t=0.42,0.9524,0.9756,0.9639,0.9737,2,1,40,71
+OOF-train t=0.14,0.9762,0.8723,0.9213,0.9386,1,6,41,66
