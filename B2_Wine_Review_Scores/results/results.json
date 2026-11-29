@@ -1,0 +1,461 @@
+{
+  "dedup": {
+    "rows_raw": 129971,
+    "rows_after": 119988,
+    "removed": 9983,
+    "removed_pct": 7.680944210631602,
+    "remaining_rows_sharing_a_description": 33
+  },
+  "eda": {
+    "pearson_points_logprice": 0.6176595850444353,
+    "spearman_points_logprice": 0.6124382040612423,
+    "pearson_points_nwords": 0.5218297932714953,
+    "top10_countries": {
+      "US": 50457,
+      "France": 20353,
+      "Italy": 17940,
+      "Spain": 6116,
+      "Portugal": 5256,
+      "Chile": 4184,
+      "Argentina": 3544,
+      "Austria": 3034,
+      "Australia": 2197,
+      "Germany": 1992
+    },
+    "top10_varieties": {
+      "Pinot Noir": 12278,
+      "Chardonnay": 10868,
+      "Cabernet Sauvignon": 8840,
+      "Red Blend": 8243,
+      "Bordeaux-style Red Blend": 6471,
+      "Riesling": 4773,
+      "Sauvignon Blanc": 4575,
+      "Syrah": 3828,
+      "Ros\u00e9": 3220,
+      "Merlot": 2896
+    },
+    "price_missing_frac": 0.06996532986631997,
+    "points_mean": 88.44223589025569,
+    "points_std": 3.092915286828905
+  },
+  "split": {
+    "train": 95990,
+    "val": 11999,
+    "test": 11999,
+    "seed": 42
+  },
+  "results": [
+    {
+      "model": "Baseline (mean)",
+      "features": "-",
+      "MAE": 2.529015116297716,
+      "RMSE": 3.0923398659271797,
+      "R2": -6.574706050477275e-06,
+      "val_MAE": 2.5250394455467395,
+      "fit_seconds": NaN,
+      "alpha": NaN,
+      "C": NaN,
+      "engine": NaN,
+      "n_trees": NaN
+    },
+    {
+      "model": "Ridge",
+      "features": "price_origin",
+      "MAE": 1.9145181484147986,
+      "RMSE": 2.4062045662327334,
+      "R2": 0.3945287725150951,
+      "val_MAE": 1.9217839296869572,
+      "fit_seconds": 0.3219747543334961,
+      "alpha": 0.3,
+      "C": NaN,
+      "engine": NaN,
+      "n_trees": NaN
+    },
+    {
+      "model": "Ridge",
+      "features": "meta",
+      "MAE": 1.8330303399164325,
+      "RMSE": 2.3196892610664768,
+      "R2": 0.4372855850032794,
+      "val_MAE": 1.84150843046707,
+      "fit_seconds": 0.5787551403045654,
+      "alpha": 1.0,
+      "C": NaN,
+      "engine": NaN,
+      "n_trees": NaN
+    },
+    {
+      "model": "Ridge",
+      "features": "text",
+      "MAE": 1.3323779135014706,
+      "RMSE": 1.6944267315041999,
+      "R2": 0.6997562295441886,
+      "val_MAE": 1.324673650590383,
+      "fit_seconds": 2.188926935195923,
+      "alpha": 0.3,
+      "C": NaN,
+      "engine": NaN,
+      "n_trees": NaN
+    },
+    {
+      "model": "Ridge",
+      "features": "combined",
+      "MAE": 1.1765244859817683,
+      "RMSE": 1.5027376602158424,
+      "R2": 0.7638462982802504,
+      "val_MAE": 1.1825263106203534,
+      "fit_seconds": 8.219772100448608,
+      "alpha": 0.3,
+      "C": NaN,
+      "engine": NaN,
+      "n_trees": NaN
+    },
+    {
+      "model": "Linear SVR",
+      "features": "meta",
+      "MAE": 1.8274774313405102,
+      "RMSE": 2.3271963190321756,
+      "R2": 0.4336375401871666,
+      "val_MAE": 1.8374217702144573,
+      "fit_seconds": 0.5633718967437744,
+      "alpha": NaN,
+      "C": 0.2,
+      "engine": NaN,
+      "n_trees": NaN
+    },
+    {
+      "model": "Linear SVR",
+      "features": "text",
+      "MAE": 1.4481921320966429,
+      "RMSE": 1.8396735955006862,
+      "R2": 0.6460760381917967,
+      "val_MAE": 1.440109544289587,
+      "fit_seconds": 0.5574533939361572,
+      "alpha": NaN,
+      "C": 0.2,
+      "engine": NaN,
+      "n_trees": NaN
+    },
+    {
+      "model": "Linear SVR",
+      "features": "combined",
+      "MAE": 1.242656598625912,
+      "RMSE": 1.5993721720114213,
+      "R2": 0.732497720409629,
+      "val_MAE": 1.2561919343026344,
+      "fit_seconds": 1.6304421424865723,
+      "alpha": NaN,
+      "C": 0.2,
+      "engine": NaN,
+      "n_trees": NaN
+    },
+    {
+      "model": "HistGradBoosting",
+      "features": "meta",
+      "MAE": 1.7528996951717852,
+      "RMSE": 2.226645402201927,
+      "R2": 0.4815217564149489,
+      "val_MAE": 1.751008584899962,
+      "fit_seconds": 5.470915794372559,
+      "alpha": NaN,
+      "C": NaN,
+      "engine": "HistGradientBoosting",
+      "n_trees": 300.0
+    },
+    {
+      "model": "HistGradBoosting",
+      "features": "text",
+      "MAE": 1.4876527481528434,
+      "RMSE": 1.8984547648058774,
+      "R2": 0.6230975819666016,
+      "val_MAE": 1.4968966482041348,
+      "fit_seconds": 24.792593717575073,
+      "alpha": NaN,
+      "C": NaN,
+      "engine": "HistGradientBoosting",
+      "n_trees": 300.0
+    },
+    {
+      "model": "HistGradBoosting",
+      "features": "combined",
+      "MAE": 1.2219560950164101,
+      "RMSE": 1.57940050326089,
+      "R2": 0.7391367138891325,
+      "val_MAE": 1.231723841389504,
+      "fit_seconds": 51.976794719696045,
+      "alpha": NaN,
+      "C": NaN,
+      "engine": "HistGradientBoosting",
+      "n_trees": 300.0
+    }
+  ],
+  "best_model_by_val_MAE": "Ridge",
+  "mae_per_band": [
+    {
+      "model": "Baseline",
+      "band": "80-84",
+      "n": 1216,
+      "MAE": 5.29505516610831,
+      "mean_true": 83.13980263157895,
+      "mean_pred": 88.43485779768727,
+      "bias_true_minus_pred": -5.29505516610831
+    },
+    {
+      "model": "Baseline",
+      "band": "85-89",
+      "n": 6248,
+      "MAE": 1.496470136200433,
+      "mean_true": 87.15076824583866,
+      "mean_pred": 88.43485779768727,
+      "bias_true_minus_pred": -1.2840895518485893
+    },
+    {
+      "model": "Baseline",
+      "band": "90-94",
+      "n": 4299,
+      "MAE": 2.989426919688876,
+      "mean_true": 91.42428471737614,
+      "mean_pred": 88.43485779768727,
+      "bias_true_minus_pred": 2.989426919688876
+    },
+    {
+      "model": "Baseline",
+      "band": "95-100",
+      "n": 236,
+      "MAE": 7.226159151465285,
+      "mean_true": 95.66101694915254,
+      "mean_pred": 88.43485779768729,
+      "bias_true_minus_pred": 7.226159151465285
+    },
+    {
+      "model": "Ridge",
+      "band": "80-84",
+      "n": 1216,
+      "MAE": 1.5046016413080903,
+      "mean_true": 83.13980263157895,
+      "mean_pred": 84.30156137501976,
+      "bias_true_minus_pred": -1.1617587434408216
+    },
+    {
+      "model": "Ridge",
+      "band": "85-89",
+      "n": 6248,
+      "MAE": 1.0456667501501737,
+      "mean_true": 87.15076824583866,
+      "mean_pred": 87.42226095760955,
+      "bias_true_minus_pred": -0.2714927117708767
+    },
+    {
+      "model": "Ridge",
+      "band": "90-94",
+      "n": 4299,
+      "MAE": 1.2342623657998486,
+      "mean_true": 91.42428471737614,
+      "mean_pred": 90.72643618256079,
+      "bias_true_minus_pred": 0.6978485348153536
+    },
+    {
+      "model": "Ridge",
+      "band": "95-100",
+      "n": 236,
+      "MAE": 1.8987370591218853,
+      "mean_true": 95.66101694915254,
+      "mean_pred": 94.08895560618241,
+      "bias_true_minus_pred": 1.5720613429701351
+    },
+    {
+      "model": "Linear SVR",
+      "band": "80-84",
+      "n": 1216,
+      "MAE": 1.8058288892643504,
+      "mean_true": 83.13980263157895,
+      "mean_pred": 84.7800254660219,
+      "bias_true_minus_pred": -1.6402228344429468
+    },
+    {
+      "model": "Linear SVR",
+      "band": "85-89",
+      "n": 6248,
+      "MAE": 1.0407535993247163,
+      "mean_true": 87.15076824583866,
+      "mean_pred": 87.50662039688565,
+      "bias_true_minus_pred": -0.3558521510469808
+    },
+    {
+      "model": "Linear SVR",
+      "band": "90-94",
+      "n": 4299,
+      "MAE": 1.3135776453883972,
+      "mean_true": 91.42428471737614,
+      "mean_pred": 90.53736710572996,
+      "bias_true_minus_pred": 0.8869176116461747
+    },
+    {
+      "model": "Linear SVR",
+      "band": "95-100",
+      "n": 236,
+      "MAE": 2.394278862124231,
+      "mean_true": 95.66101694915254,
+      "mean_pred": 93.39250083912296,
+      "bias_true_minus_pred": 2.2685161100296023
+    },
+    {
+      "model": "HistGradBoosting",
+      "band": "80-84",
+      "n": 1216,
+      "MAE": 1.7593415388303293,
+      "mean_true": 83.13980263157895,
+      "mean_pred": 84.73197307793937,
+      "bias_true_minus_pred": -1.5921704463604356
+    },
+    {
+      "model": "HistGradBoosting",
+      "band": "85-89",
+      "n": 6248,
+      "MAE": 1.069725063070093,
+      "mean_true": 87.15076824583866,
+      "mean_pred": 87.40347802205748,
+      "bias_true_minus_pred": -0.25270977621881113
+    },
+    {
+      "model": "HistGradBoosting",
+      "band": "90-94",
+      "n": 4299,
+      "MAE": 1.2426285128042625,
+      "mean_true": 91.42428471737614,
+      "mean_pred": 90.6458123342856,
+      "bias_true_minus_pred": 0.7784723830905438
+    },
+    {
+      "model": "HistGradBoosting",
+      "band": "95-100",
+      "n": 236,
+      "MAE": 2.106736026596437,
+      "mean_true": 95.66101694915254,
+      "mean_pred": 93.63624996358365,
+      "bias_true_minus_pred": 2.024766985568875
+    }
+  ],
+  "test_band_counts": {
+    "80-84": 1216,
+    "85-89": 6248,
+    "90-94": 4299,
+    "95-100": 236
+  },
+  "regression_to_mean": {
+    "best_model": "Ridge",
+    "std_true": 3.092329700364493,
+    "std_pred": 2.7458863100682582,
+    "corr_true_pred": 0.8741212082342736,
+    "pred_min": 78.52619189236903,
+    "pred_max": 99.2752194996113,
+    "n_test_true_ge95": 236,
+    "n_test_pred_ge95": 128,
+    "n_test_true_le82": 302,
+    "n_test_pred_le82": 114
+  },
+  "extremes": [
+    {
+      "group": "80-82",
+      "n": 302,
+      "MAE": 1.7415395288976567,
+      "mean_true": 81.47019867549669,
+      "mean_pred": 82.95303058480168
+    },
+    {
+      "group": "95+",
+      "n": 236,
+      "MAE": 1.8987370591218853,
+      "mean_true": 95.66101694915254,
+      "mean_pred": 94.08895560618241
+    }
+  ],
+  "ridge_top_up": {
+    "97": 8.049041453426616,
+    "unbelievable": 7.727188115767422,
+    "stunningly": 7.589710068277503,
+    "93": 7.568955545542985,
+    "96": 7.464561526905734,
+    "cayuse": 7.3335331076859225,
+    "superintense": 7.223317154130725,
+    "98": 6.9318688432429845,
+    "gorgeous": 6.7052977298420915,
+    "superb": 6.70041385576443,
+    "masterpiece": 6.677879692582578,
+    "ehren": 6.466412063749603,
+    "92": 6.403432672494516,
+    "stunner": 6.313498514244956,
+    "montmains": 6.297483904231481,
+    "beautiful": 6.193180672266049,
+    "greatness": 6.0299420050821135,
+    "amazingly": 6.0198463486692075,
+    "accomplishment": 5.926533087971194,
+    "addictively": 5.8230706432448835
+  },
+  "ridge_top_down": {
+    "devolves": -5.649736278500591,
+    "treacly": -4.733286242544192,
+    "weird": -4.509446820924899,
+    "spineless": -4.417711933538788,
+    "lacks": -4.26882441153275,
+    "odd": -3.985143654972623,
+    "strange": -3.9666037827920233,
+    "skunky": -3.960190549601224,
+    "nonexistent": -3.9172470193168762,
+    "pascal": -3.8650338598087837,
+    "justify": -3.85302965239378,
+    "starchy": -3.8107164983398465,
+    "questions": -3.740480100967593,
+    "disappointing": -3.6995136034782306,
+    "bode": -3.6781376338184417,
+    "bricked": -3.656079110817664,
+    "rampant": -3.6388679275512157,
+    "charmless": -3.6343663617893776,
+    "particles": -3.6124921689240637,
+    "dullness": -3.542323917710912
+  },
+  "no_dedup_experiment": {
+    "n_raw": 129971,
+    "n_test": 12998,
+    "leaked_frac": 0.12101861824896137,
+    "ridge_alpha_0.1": {
+      "all": {
+        "MAE": 1.1805917212431691,
+        "RMSE": 1.5075635412270398,
+        "R2": 0.7596471104421006
+      },
+      "leaked_rows": {
+        "MAE": 1.0085708490495287,
+        "RMSE": 1.2886171442407168,
+        "R2": 0.693574298783692
+      },
+      "clean_rows": {
+        "MAE": 1.2042756452659786,
+        "RMSE": 1.53526471095184,
+        "R2": 0.7645646743840993
+      }
+    },
+    "ridge_alpha_0.3": {
+      "all": {
+        "MAE": 1.1724081944627684,
+        "RMSE": 1.4939836457301034,
+        "R2": 0.7639577300375449
+      },
+      "leaked_rows": {
+        "MAE": 1.0154230181727792,
+        "RMSE": 1.2951654524610272,
+        "R2": 0.6904520862698782
+      },
+      "clean_rows": {
+        "MAE": 1.1940219959773555,
+        "RMSE": 1.5193207722000848,
+        "R2": 0.7694293399891639
+      }
+    }
+  },
+  "hyperparams": {
+    "Ridge": {
+      "alpha": 0.3
+    }
+  }
+}
