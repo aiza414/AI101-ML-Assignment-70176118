@@ -1,0 +1,7 @@
+,0
+images,8091
+captions,40455
+train/val/test images,6000/1000/1091
+mean caption length,10.8
+vocab (all),8425
+vocab (min_freq>=5),2546

@@ -1,0 +1,9 @@
+Component,Setting
+Encoder,"frozen ResNet-50 (2048-d) / EfficientNet-B0 (1280-d), ImageNet weights"
+Image branch,"Dropout(0.5) -> Linear(feat,256) -> ReLU"
+Language branch,"Embedding(vocab,256) -> Dropout(0.5) -> LSTM(256)"
+Merge / decoder,"add -> Linear(256,256) -> ReLU -> Dropout(0.5) -> Linear(256,vocab) (softmax in the loss)"
+Vocabulary,"2546 words (min_freq=5), max caption length 34"
+Optimiser,"Adam, lr=0.001, grad-clip 5, batch 128"
+Epochs / early stopping,"max 25, patience 3 on val loss"
+Seed / hardware,42 / Tesla T4
