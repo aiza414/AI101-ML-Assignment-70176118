@@ -1,7 +1,7 @@
 # AI Use Disclosure
 
 # Tools used
-Claude (Anthropic, Claude Sonnet 5.5).
+Claude (Anthropic, Claude Sonnet 5.5)
 
 # A1: Breast Cancer Diagnosis
 I used Claude to provide the Python code of the A1 notebook (data loading, EDA, pipelines, tuning, evaluation, threshold study, feature analysis) and to assist in writing the A1 report (structure, drafting). I ran the notebook myself, and I checked every number and statement in the report against my own notebook outputs. I read the code and the scikit-learn documentation to understand it.
