@@ -1,0 +1,2 @@
+# AI Use Disclosure
+I used Claude (Anthropic) only to write the code of the A1 notebook. I verified it by running the notebook end to end and reading the code and the scikit-learn documentation. The report text, results and analysis were produced and checked by me, and I take full responsibility for this work
